@@ -55,6 +55,7 @@ Karmazyn (poza root): `software/mazur_crystal/neural_lambda.py` — szew `releva
 | `runlog.py` | kryterium #5 — `runs/<UTC>_<name>/` (meta, hparams, loss.csv) |
 | `precision.py` | kryterium #2 — AMP bf16 + `assert_finite` na zamku |
 | `lm_tiny.py` | kryterium #1b — tiny causal LM (Most \| Softmax attn) |
+| `holon_backend.py` | przebieg LM z `runs/` jako lokalny backend LLM Holona (`MostChat`, `register_with_holon`); CLI generacji i `--listen` = `karmazyn_listener` Karmin_Ae z Mostem. Pierwsze użycie poza testami: szyna agenta KarmazynOs (2026-12-05) |
 | `import_struktura_atomow.py` | CSV/JSON konfiguracja elektronowa → Φ |
 | `import_literature.py` | `.md`/`.txt` → sekcje/chunki Φ |
 | `qm_orbitals_data.py` | Aufbau syntetyczny → Φ |
@@ -83,6 +84,7 @@ Karmazyn (poza root): `software/mazur_crystal/neural_lambda.py` — szew `releva
 | `bench_nbody.py` | solar / three |
 | `doswiadczenie/testy/test_mask.py` | mask InfoNCE / attn |
 | `doswiadczenie/testy/test_memory_bus.py` | MemoryBus happy-path |
+| `doswiadczenie/testy/test_holon_backend.py` | `MostChat` / `register_with_holon` na małym losowym modelu (bez wag z `runs/`) |
 
 ## Formuła zamka (przypomnienie)
 
